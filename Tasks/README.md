@@ -1,56 +1,49 @@
 # Task Force tasks
 
-Nine tasks start in January 2027. Work happens in two groups, each covering two pillars, with standardization and the Catena-X exchange running across both. Version of December 18, 2026.
+The four pillars are merged into two groups. Nine tasks start in January 2027; standardization and the Catena-X exchange run across both groups. Version of December 18, 2026.
 
 ## Structure
 
 ```mermaid
-flowchart TB
-    classDef pillar fill:#DCE6F2,stroke:#1F3A5F,color:#1F3A5F
+flowchart LR
+    classDef tf fill:#1F3A5F,stroke:#1F3A5F,color:#FFFFFF
+    classDef group fill:#DCE6F2,stroke:#1F3A5F,color:#1F3A5F
     classDef ready fill:#E6F4EA,stroke:#2E7D32,color:#1B5E20
     classDef later fill:#FFFFFF,stroke:#9E9E9E,color:#616161,stroke-dasharray:4 3
 
-    subgraph GA["Group A: Trust and technology"]
-        direction LR
-        P1["Pillar 1<br/>Agent governance and trust"]:::pillar
-        P2["Pillar 2<br/>AI-ready technology and architecture"]:::pillar
-        P1 --> T11["1.1 Trust mechanism mapping"]:::ready
-        P1 --> T14["1.4 Governance note"]:::ready
-        P1 -.-> T13["1.3 Gaia-X alignment"]:::later
-        P1 -.-> T15["1.5 Risks and mitigations"]:::later
-        P2 --> T21["2.1 Reference pattern"]:::ready
-        P2 --> T22["2.2 MCP and A2A gap analysis"]:::ready
-    end
+    TF["Task Force on<br/>Data Spaces and AI"]:::tf
 
-    subgraph GB["Group B: Use cases and AI testbed"]
-        direction LR
-        P3["Pillar 3<br/>Use cases, value and outreach"]:::pillar
-        P4["Pillar 4<br/>AI testbed"]:::pillar
-        P3 --> T31["3.1 Shared template"]:::ready
-        P3 --> T32["3.2 First 10 use cases"]:::ready
-        P3 --> T33["3.3 One-page value case"]:::ready
-        P4 --> T42["4.2 AI testbed scenarios"]:::ready
-        P4 --> T43["4.3 AI testbed demo plan"]:::ready
-    end
+    TF --> GA["Group A<br/>Trust and technology<br/>(Pillars 1 and 2 merged)"]:::group
+    TF --> GB["Group B<br/>Use cases and AI testbed<br/>(Pillars 3 and 4 merged)"]:::group
+    TF --> GX["Across both groups"]:::group
 
-    subgraph GX["Across both groups"]
-        direction LR
-        X1["X.1 Standardization needs"]:::later
-        X2["X.2 Catena-X exchange"]:::later
-    end
+    GA --> T11["1.1 Trust mechanism mapping"]:::ready
+    GA --> T14["1.4 Governance note"]:::ready
+    GA --> T21["2.1 Reference pattern"]:::ready
+    GA --> T22["2.2 MCP and A2A gap analysis"]:::ready
+    GA -.-> T13["1.3 Gaia-X alignment"]:::later
+    GA -.-> T15["1.5 Risks and mitigations"]:::later
 
-    GA ~~~ GB
-    GB ~~~ GX
+    GB --> T31["3.1 Shared template"]:::ready
+    GB --> T32["3.2 First 10 use cases"]:::ready
+    GB --> T33["3.3 One-page value case"]:::ready
+    GB --> T42["4.2 AI testbed scenarios"]:::ready
+    GB --> T43["4.3 AI testbed demo plan"]:::ready
+
+    GX -.-> X1["X.1 Standardization needs"]:::later
+    GX -.-> X2["X.2 Catena-X exchange"]:::later
 ```
 
-Green: ready to start (three or more members). Dashed: starts as soon as three members join.
+Green: ready to start (three or more members). Dashed: starts as soon as three members join. The structure stays flexible.
 
 ## Timeline
 
-```mermaid
-flowchart LR
-    S1["December 18, 2026<br/>Confirm coordinators<br/>and members"] --> S2["Week of January 11, 2027<br/>Kickoff of each<br/>ready task"] --> S3["February to mid-March<br/>Each group meets<br/>every two weeks"] --> S4["March 26, 2027<br/>First draft or<br/>short status"]
-```
+| When | What |
+|---|---|
+| December 18, 2026 | Confirm coordinators and members |
+| Week of January 11, 2027 | Kickoff of each ready task |
+| February to mid-March 2027 | Each group meets for 30 minutes every two weeks |
+| March 26, 2027 | Each task shows a first draft or a short status |
 
 ## Who works on what
 
@@ -91,5 +84,6 @@ Task members have edit access to their Word documents. For access problems or to
 ## How we work
 
 - A task starts as soon as three members join; one of them coordinates.
-- Common basis: the data space concept, the Dataspace Protocol (DSP) and the Decentralized Claims Protocol (DCP). The Eclipse Dataspace Components (EDC) are one reference implementation among others. The trust framework stays the choice of each data space authority.
+- Common basis: the data space concept, the Dataspace Protocol (DSP) and the Decentralized Claims Protocol (DCP). The Eclipse Dataspace Components (EDC) are one reference implementation among others.
+- Each data space governance authority (DSGA) decides on the trust framework of its data space.
 - Task Force outputs are aligned with the IDSA standardization paper and the AI testbed.
