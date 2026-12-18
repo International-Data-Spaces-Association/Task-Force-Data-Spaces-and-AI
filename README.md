@@ -3,7 +3,7 @@
 To join the Task Force mailing group, please [fill in this form](https://forms.office.com/e/Dfd5JCyw4h).
 Please note that this Task Force is for **IDSA members only.** To become a member you can [visit this page](https://internationaldataspaces.org/we/become-a-member/).
 
-> **Status (November 2026):** The Task Force published its first output, the position paper *Data Spaces and AI: Trustworthy Agentic Participation in Data Spaces*, in July 2026 and reconvened in September 2026. The [Backlog](Backlog.MD) is now organized in four pillars, each run as an interest group. A pillar questionnaire (deadline December 2, 2026) turns the pillars into concrete tasks with leads, and an international testbed continues in parallel.
+> **Status (December 2026):** The Task Force published its first output, the position paper *Data Spaces and AI: Trustworthy Agentic Participation in Data Spaces*, in July 2026 and reconvened in September 2026. The four pillars of the [Backlog](Backlog.MD) are now merged into two groups, and nine tasks start in January 2027 (see the [task overview](Tasks/README.md)). An international testbed continues in parallel.
 
 ---
 
@@ -44,7 +44,7 @@ Since September 2026 the next outputs are organized in four pillars, each run as
 | **3 · Use cases, value and outreach** | Real cases that show the value of data spaces for AI |
 | **4 · Testbed use cases and demos** | Use cases and requirements members want to test and demonstrate |
 
-Legal and organizational aspects (such as the EU AI Act and diverging regional rules for agents acting across data spaces) are covered within Pillar 1 or as a fifth pillar. Pillars 3 and 4 may be merged once concrete tasks are identified, and standardization is being considered as an additional topic. Details, first outputs and the related outcomes are in the [Backlog](Backlog.MD).
+Legal and organizational aspects (such as the EU AI Act and diverging regional rules for agents acting across data spaces) are covered within Pillar 1 or as a fifth pillar. Since December 2026 the pillars are merged into two groups: trust and technology (Pillars 1 and 2) and use cases and the AI testbed (Pillars 3 and 4). Standardization and the exchange with Catena-X run across both groups. The tasks, members and working documents are in the [task overview](Tasks/README.md). Details, first outputs and the related outcomes are in the [Backlog](Backlog.MD).
 
 ---
 
@@ -72,7 +72,8 @@ The Task Force began in April 2026 with a **3-month working period**, producing 
 | **2 · Development** | May 2026 | Develop content across topic areas | Draft position paper |
 | **3 · Review & Publication** | June to July 2026 | Community review and consolidation | Position paper published (July 2026) |
 | **4 · Reconvene & Review Backlog** | September to October 2026 | Review backlog items, evaluate feedback, scope next outputs | Backlog regrouped into four pillars |
-| **5 · Pillar Work** | From November 2026 | Interest groups, member survey and questionnaire, testbed | In progress |
+| **5 · Pillar Work** | November to December 2026 | Interest groups, member survey and questionnaire, testbed | Nine tasks in two groups |
+| **6 · Task Work** | From January 2027 | Task kickoffs, group meetings every two weeks | First drafts or status by March 26, 2027 |
 
 ---
 
