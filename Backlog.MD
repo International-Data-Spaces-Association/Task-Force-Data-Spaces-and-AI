@@ -1,28 +1,63 @@
 # Backlog: Data Spaces and AI
 
-> **Status (December 2026):** The position paper *Data Spaces and AI: Trustworthy Agentic Participation in Data Spaces* (Version 1.0, July 2026) is published. Since September 2026 the outcomes below are grouped into four pillars, each run as an interest group. Since December 2026 the pillars are merged into two groups with nine tasks, listed in the [task overview](Tasks/README.md). Outcome numbers stay unchanged so that earlier references remain valid.
+> **Status (December 2026):** The position paper *Data Spaces and AI: Trustworthy Agentic Participation in Data Spaces* (Version 1.0, July 2026) is published. The work now runs in tasks, listed with their members and working documents in the [task overview](Tasks/README.md). This backlog holds the topics that are not yet a task and, for reference, the ten earlier outcomes from 2026.
 
-## Pillars
+To take part, join a task or pick up an open topic: open a [GitHub issue](../../issues) or contact Anil.
 
-| Pillar | Focus | First output | Outcomes |
-|---|---|---|---|
-| 1. Agent governance and trust | Agent identity, policies, audit and AI regulation | Short note on agent governance, aligned with the Gaia-X compliance work | 3, 4, 7 |
-| 2. AI-ready technology and architecture | Connecting AI agents to data spaces, semantics and architecture | Developer guidance on the Model Context Protocol (MCP) and the Dataspace Protocol (DSP); agentic AI input to the Data Spaces Support Centre (DSSC) Blueprint | 1, 2, 5, 6, 8 |
-| 3. Use cases, value and outreach | Real cases that show the value of data spaces for AI | Use case catalog (possibly via the Data Spaces Radar) and a one-page value case | 5, 9 |
-| 4. Testbed use cases and demos | Use cases and requirements members want to test and demonstrate | 3 to 5 candidate use cases with requirements | 10 |
+## Current tasks
 
-- **Legal and organizational aspects** (EU AI Act, Data Act, General Data Protection Regulation (GDPR), diverging regional rules for agents acting across data spaces) are covered within Pillar 1 or as a fifth pillar. This is still open.
-- **Pillar questionnaire** (sent November 20, 2026, closed December 2): its results defined the first nine tasks, which start in January 2027. See the [task overview](Tasks/README.md).
-- **Two groups** (agreed December 4, 2026): trust and technology (Pillars 1 and 2) and use cases and the AI testbed (Pillars 3 and 4).
-- **Standardization** (raised on November 20, 2026) runs across both groups as task X.1, which starts once three members join. Any work builds on top of the DSP, the Decentralized Claims Protocol (DCP) and the existing architecture without changing them.
-- **A member survey** on activities, needs, concerns and expectations, including expectations for the testbed, runs across all pillars.
-- **The testbed** continues in parallel as an interest group with parties from Europe and Asia.
+Since December 2026 the four pillars are merged into two groups. Standardization and the exchange with Catena-X run across both groups. All tasks build on the data space concept, the Dataspace Protocol (DSP) and the Decentralized Claims Protocol (DCP) without changing them.
+
+| Group | Starts in January 2027 | Starts once three members join |
+|---|---|---|
+| **A · Trust and technology** (Pillars 1 and 2) | 1.1 Trust mechanism mapping, 1.4 Governance note, 2.1 Reference pattern, 2.2 MCP and A2A gap analysis | 1.3 Gaia-X alignment, 1.5 Risks and mitigations |
+| **B · Use cases and AI testbed** (Pillars 3 and 4) | 3.1 Shared template, 3.2 First 10 use cases, 3.3 One-page value case, 4.2 AI testbed scenarios, 4.3 AI testbed demo plan | None |
+| **Across both groups** | None | X.1 Standardization needs, X.2 Catena-X exchange |
+
+MCP: Model Context Protocol. A2A: Agent2Agent protocol.
+
+## Open topics
+
+Topics raised by members that are not yet a task. A topic becomes a task as soon as three members join and one of them coordinates.
+
+| Topic | Scope | Earlier outcome |
+|---|---|---|
+| Training data and usage control | Companion paper on training data announced in the position paper: policies that separate training, fine-tuning, inference and output reuse, with policy templates as input to future versions of the IDSA Rulebook | 3 |
+| Legal and organizational aspects | EU AI Act, Data Act, Data Governance Act, General Data Protection Regulation (GDPR) and diverging rules outside the EU for agents acting across data spaces | 4 |
+| International governance of AI agents | Policy view on trust rules for AI agents that act across jurisdictions | 4 |
+| Data Spaces Support Centre (DSSC) Blueprint input | Impact of agentic AI on the building blocks of the DSSC Blueprint, with change proposals | 2, 5 |
+| Metadata and catalogs for AI assets | Describing models, datasets and services for discovery and semantic interoperability, vector embeddings and data quality for AI | 8 |
+| Compute-to-data and federated learning | Patterns for running AI close to the data without moving it across organizational boundaries | 6 |
+| AI Factories and testing facilities | Links to AI Factories, data labs and Testing and Experimentation Facilities (TEFs) | 9, 10 |
+| International Telecommunication Union (ITU) work on AI agents | Mapping the ITU work on AI agents to the shared template (3.1) and the gap analysis (2.2) | None |
+| Open-source AI models | How data spaces support open-source AI models; the scope is still to be agreed | None |
+| White paper and outreach | White paper and video on data spaces and AI, once the use case catalog exists | 1, 9 |
 
 ---
 
+## Earlier outcomes (2026)
+
+In spring 2026 the Task Force collected ten candidate outcomes. They shaped the position paper and the four pillars and are no longer worked on as separate items. Outcome 1 fed directly into the position paper. The table shows where each outcome continues. The original descriptions follow, so that earlier references stay valid.
+
+| # | Earlier outcome | Continues in tasks | Continues in open topics |
+|---|---|---|---|
+| 1 | DSP × AI Protocols Position Paper | 2.2 | White paper and outreach |
+| 2 | AI × Data Spaces Reference Architecture | 2.1 | DSSC Blueprint input |
+| 3 | AI Governance Model & Usage Control Policies | 1.4 | Training data and usage control |
+| 4 | Trust Framework & EU AI Act Alignment | 1.1, 1.5 | Legal and organizational aspects, international governance of AI agents |
+| 5 | Guidelines & Best Practices for AI–DS Integration | 1.4, 2.1, X.1 | DSSC Blueprint input |
+| 6 | Compute-to-Data & Federated Learning Patterns | None | Compute-to-data and federated learning |
+| 7 | Agentic AI Blueprint | 1.1, 2.1 | None |
+| 8 | Metadata & Catalogue Extensions for AI | X.1 | Metadata and catalogs for AI assets |
+| 9 | Use Cases Collection | 3.1, 3.2, 3.3 | AI Factories and testing facilities, white paper and outreach |
+| 10 | International Testbed for AI Data Spaces | 4.2, 4.3 | AI Factories and testing facilities |
+
+<details>
+<summary><b>Original descriptions of the ten earlier outcomes</b></summary>
+
 ## Outcome #1: DSP × AI Protocols Position Paper
 
-How the Dataspace Protocol relates to emerging AI protocols, and why they complement each other.
+How the Dataspace Protocol relates to emerging AI protocols and why they complement each other.
 
 **Covers:**
 
@@ -53,7 +88,7 @@ A technical extension of the IDSA Reference Architecture showing where and how A
 
 ## Outcome #3: AI Governance Model & Usage Control Policies
 
-The rules for AI in data spaces: when AI may use data, when not, and how those rules are written and enforced.
+The rules for AI in data spaces: when AI may use data, when not and how those rules are written and enforced.
 
 **Covers:**
 
@@ -91,11 +126,11 @@ A practical guide for organizations integrating AI into their data spaces.
 
 - Guidelines / Best Practices for AI-DS Integration: technical aspects, safety and security, AI governance in data spaces, enforcement.
 - Requirements and technical specifications for AI data spaces standardisation
-- Define clearly the Usage Control Policies of the AI Modules together with the actors involved in training, service providing, and service AI Modules consuming
+- Define clearly the Usage Control Policies of the AI Modules together with the actors involved in training, service providing and service AI Modules consuming
 - Provide outlines on how to properly create an evolving ecosystem to leverage AI from data among multiple participants
 - Define responsibility for both AI/Tools and the human users behind AI
 - Actionable outputs: standards, governance frameworks, real-world pilots
-- Guidance on interoperability, trust, and policy enforcement in AI systems
+- Guidance on interoperability, trust and policy enforcement in AI systems
 
 ## Outcome #6: Compute-to-Data & Federated Learning Patterns
 
@@ -111,7 +146,7 @@ Technical patterns for running AI close to the data without moving it across org
 
 ## Outcome #7: Agentic AI Blueprint
 
-How DSP can be extended to support AI agents with proper identity, accountability, and decision boundaries.
+How DSP can be extended to support AI agents with proper identity, accountability and decision boundaries.
 
 **Covers:**
 
@@ -123,7 +158,7 @@ How DSP can be extended to support AI agents with proper identity, accountabilit
 
 ## Outcome #8: Metadata & Catalogue Extensions for AI
 
-How data spaces describe, catalogue, and quality-check AI assets.
+How data spaces describe, catalogue and quality-check AI assets.
 
 **Covers:**
 
@@ -132,14 +167,14 @@ How data spaces describe, catalogue, and quality-check AI assets.
 - Metadata definition of AI modules to be integrated into the Data Space Catalogue
 - Preparing Data Quality requirements for AI
 - Vector-embeddings in the catalogue
-- Extending the IDS Information Model to support discovery and semantic interoperability of AI assets — models, datasets, services
+- Extending the IDS Information Model to support discovery and semantic interoperability of AI assets: models, datasets, services
 - More flexible application profiles harmonized with AI-stack
 - Use of PETs linked to AI modules communication
 - Impact on standardisation (both AI- and DS-related)
 
 ## Outcome #9: Use Cases Collection
 
-A curated catalogue of real-world examples: what works, what doesn't, and what's needed.
+A curated catalogue of real-world examples: what works, what doesn't and what's needed.
 
 **Covers:**
 
@@ -160,3 +195,5 @@ A curated catalogue of real-world examples: what works, what doesn't, and what's
 - A list of liaison organizations collaborating to address challenges in AI data spaces
 - A whitepaper "Challenges in the Appropriate Use of AI and Data in International Data Spaces"
 - Establish partnerships with organizations for conducting research on AI data spaces
+
+</details>
