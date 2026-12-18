@@ -44,7 +44,7 @@ Since September 2026 the next outputs are organized in four pillars, each run as
 | **3 · Use cases, value and outreach** | Real cases that show the value of data spaces for AI |
 | **4 · Testbed use cases and demos** | Use cases and requirements members want to test and demonstrate |
 
-Legal and organizational aspects (such as the EU AI Act and diverging regional rules for agents acting across data spaces) are covered within Pillar 1 or as a fifth pillar. Since December 2026 the pillars are merged into two groups: trust and technology (Pillars 1 and 2) and use cases and the AI testbed (Pillars 3 and 4). Standardization and the exchange with Catena-X run across both groups. The tasks, members and working documents are in the [task overview](Tasks/README.md). Details, first outputs and the related outcomes are in the [Backlog](Backlog.MD).
+Since December 2026 the pillars are merged into two groups: trust and technology (Pillars 1 and 2) and use cases and the AI testbed (Pillars 3 and 4). Standardization and the exchange with Catena-X run across both groups. The tasks, members and working documents are in the [task overview](Tasks/README.md). Topics that are not yet a task, such as legal and organizational aspects (for example the EU AI Act and diverging regional rules for agents acting across data spaces), are in the [Backlog](Backlog.MD).
 
 ---
 
@@ -53,7 +53,7 @@ Legal and organizational aspects (such as the EU AI Act and diverging regional r
 The Task Force operates as an open, member-driven working group. During active phases it meets **bi-weekly** via video call and collaborates asynchronously through this GitHub repository.
 
 - Meeting agendas and notes are published in the [Meeting-Minutes](Meeting-Minutes) folder
-- Candidate outcomes and open topics are tracked in the [Backlog](Backlog.MD)
+- Tasks are tracked in the [task overview](Tasks/README.md) and open topics in the [Backlog](Backlog.MD)
 - Meeting recordings are shared with registered Task Force members via Microsoft Teams
 - Questions and proposals can be raised as [GitHub Issues](../../issues)
 - All outputs are developed transparently and versioned here
