@@ -40,7 +40,7 @@ Green: ready to start (three or more members). Dashed: starts as soon as three m
 
 | When | What |
 |---|---|
-| December 18, 2026 | Confirm coordinators and members |
+| Until the kickoff | Interested members check the initial working document of their task and agree on who coordinates |
 | Week of January 11, 2027 | Kickoff of each ready task |
 | February to mid-March 2027 | Each group meets for 30 minutes every two weeks |
 | March 26, 2027 | Each task shows a first draft or a short status |
