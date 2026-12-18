@@ -11,6 +11,7 @@ flowchart TB
     classDef later fill:#FFFFFF,stroke:#9E9E9E,color:#616161,stroke-dasharray:4 3
 
     subgraph GA["Group A: Trust and technology"]
+        direction LR
         P1["Pillar 1<br/>Agent governance and trust"]:::pillar
         P2["Pillar 2<br/>AI-ready technology and architecture"]:::pillar
         P1 --> T11["1.1 Trust mechanism mapping"]:::ready
@@ -22,6 +23,7 @@ flowchart TB
     end
 
     subgraph GB["Group B: Use cases and AI testbed"]
+        direction LR
         P3["Pillar 3<br/>Use cases, value and outreach"]:::pillar
         P4["Pillar 4<br/>AI testbed"]:::pillar
         P3 --> T31["3.1 Shared template"]:::ready
@@ -32,9 +34,13 @@ flowchart TB
     end
 
     subgraph GX["Across both groups"]
+        direction LR
         X1["X.1 Standardization needs"]:::later
         X2["X.2 Catena-X exchange"]:::later
     end
+
+    GA ~~~ GB
+    GB ~~~ GX
 ```
 
 Green: ready to start (three or more members). Dashed: starts as soon as three members join.
