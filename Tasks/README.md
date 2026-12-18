@@ -90,7 +90,7 @@ Task members have edit access to their Word documents. For access problems or to
 First draft, for discussion at the meeting on January 15, 2027. Tasks run in parallel and share interim results; none waits for another to finish. The arrows show which result one task hands to another.
 
 ```mermaid
-flowchart LR
+flowchart TB
     classDef a fill:#DCE6F2,stroke:#1F3A5F,color:#1F3A5F
     classDef b fill:#E6F4EA,stroke:#2E7D32,color:#1B5E20
     classDef ext fill:#FFFFFF,stroke:#9E9E9E,color:#616161,stroke-dasharray:4 3
