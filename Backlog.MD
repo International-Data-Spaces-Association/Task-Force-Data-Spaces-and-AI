@@ -1,6 +1,6 @@
 # Backlog: Data Spaces and AI
 
-> **Status (November 2026):** The position paper *Data Spaces and AI: Trustworthy Agentic Participation in Data Spaces* (Version 1.0, July 2026) is published. Since September 2026 the outcomes below are grouped into four pillars, each run as an interest group. Outcome numbers stay unchanged so that earlier references remain valid.
+> **Status (December 2026):** The position paper *Data Spaces and AI: Trustworthy Agentic Participation in Data Spaces* (Version 1.0, July 2026) is published. Since September 2026 the outcomes below are grouped into four pillars, each run as an interest group. Since December 2026 the pillars are merged into two groups with nine tasks, listed in the [task overview](Tasks/README.md). Outcome numbers stay unchanged so that earlier references remain valid.
 
 ## Pillars
 
@@ -12,9 +12,9 @@
 | 4. Testbed use cases and demos | Use cases and requirements members want to test and demonstrate | 3 to 5 candidate use cases with requirements | 10 |
 
 - **Legal and organizational aspects** (EU AI Act, Data Act, General Data Protection Regulation (GDPR), diverging regional rules for agents acting across data spaces) are covered within Pillar 1 or as a fifth pillar. This is still open.
-- **Pillar questionnaire** (sent November 20, 2026, deadline December 2): collects the tasks to start with, own task proposals with a definition of done and volunteers to lead, per pillar. The results define the first tasks and leads of each interest group.
-- **Pillars 3 and 4** are closely intertwined and may be merged once concrete tasks are identified.
-- **Standardization** (raised on November 20, 2026): how the interplay between AI and data spaces affects standardization is not yet covered by a pillar. Any work builds on top of the DSP, the Decentralized Claims Protocol (DCP) and the existing architecture without changing them. Ideas are collected through the questionnaire.
+- **Pillar questionnaire** (sent November 20, 2026, closed December 2): its results defined the first nine tasks, which start in January 2027. See the [task overview](Tasks/README.md).
+- **Two groups** (agreed December 4, 2026): trust and technology (Pillars 1 and 2) and use cases and the AI testbed (Pillars 3 and 4).
+- **Standardization** (raised on November 20, 2026) runs across both groups as task X.1, which starts once three members join. Any work builds on top of the DSP, the Decentralized Claims Protocol (DCP) and the existing architecture without changing them.
 - **A member survey** on activities, needs, concerns and expectations, including expectations for the testbed, runs across all pillars.
 - **The testbed** continues in parallel as an interest group with parties from Europe and Asia.
 
