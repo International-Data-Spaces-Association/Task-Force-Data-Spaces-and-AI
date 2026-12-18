@@ -62,9 +62,12 @@ Green: ready to start (three or more members). Dashed: starts as soon as three m
 | Muhammad Ali (ARDC) | | | ● | ● | ● | | ● | | ● |
 | Reinhold Achatz (IDSA Board) | | ● | | | | | | | |
 | Sohvi Virkkula (VTT) | | ● | | | ● | ● | | ● | |
-| **People per task** | **4** | **6** | **3** | **4** | **4** | **4** | **4** | **3** | **3** |
+| Yasser Mohammad (NEC) | | | | ● | | | | ● | ● |
+| **People per task** | **4** | **6** | **3** | **5** | **4** | **4** | **4** | **4** | **4** |
 
-Lenny Hofmann (T-Systems) stands in for Chris on the AI testbed. Also offered help on the AI testbed: Yasser Mohammad, Johannes Schramm and Giuseppe Zangari.
+Lenny Hofmann (T-Systems) stands in for Chris on the AI testbed. Also offered help on the AI testbed: Johannes Schramm and Giuseppe Zangari.
+
+Yasser Mohammad (NEC) joins X.2 Catena-X exchange and offers to coordinate it, as co-lead of the Catena-X Trusted AI expert group.
 
 ## Working documents
 
