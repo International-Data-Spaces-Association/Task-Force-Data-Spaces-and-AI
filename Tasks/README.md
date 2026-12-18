@@ -62,6 +62,7 @@ Green: ready to start (three or more members). Dashed: starts as soon as three m
 | Muhammad Ali (ARDC) | | | ● | ● | ● | | ● | | ● |
 | Reinhold Achatz (IDSA Board) | | ● | | | | | | | |
 | Sohvi Virkkula (VTT) | | ● | | | ● | ● | | ● | |
+| **People per task** | **4** | **6** | **3** | **4** | **4** | **4** | **4** | **3** | **3** |
 
 Lenny Hofmann (T-Systems) stands in for Chris on the AI testbed. Also offered help on the AI testbed: Yasser Mohammad, Johannes Schramm and Giuseppe Zangari.
 
