@@ -85,6 +85,76 @@ Yasser Mohammad (NEC) joins X.2 Catena-X exchange and offers to coordinate it, a
 
 Task members have edit access to their Word documents. For access problems or to join a task, contact Anil.
 
+## Dependencies
+
+First draft, for discussion at the meeting on January 15, 2027. Tasks run in parallel and share interim results; none waits for another to finish. The arrows show which result one task hands to another.
+
+```mermaid
+flowchart LR
+    classDef a fill:#DCE6F2,stroke:#1F3A5F,color:#1F3A5F
+    classDef b fill:#E6F4EA,stroke:#2E7D32,color:#1B5E20
+    classDef ext fill:#FFFFFF,stroke:#9E9E9E,color:#616161,stroke-dasharray:4 3
+
+    subgraph GA["Group A · Trust and technology"]
+        T11["1.1 Trust mechanism mapping"]:::a
+        T22["2.2 MCP and A2A gap analysis"]:::a
+        T21["2.1 Reference pattern"]:::a
+        T14["1.4 Governance note"]:::a
+    end
+
+    subgraph GB["Group B · Use cases and AI testbed"]
+        T31["3.1 Shared template"]:::b
+        T32["3.2 First 10 use cases"]:::b
+        T33["3.3 One-page value case"]:::b
+        T42["4.2 AI testbed scenarios"]:::b
+        T43["4.3 AI testbed demo plan"]:::b
+    end
+
+    X1["X.1 Standardization needs"]:::ext
+    TB["AI testbed"]:::ext
+
+    T11 -->|gap list| T14
+    T11 -->|gap list| T21
+    T11 -->|findings| T22
+    T22 -->|gap list| T21
+    T21 -->|pattern| T14
+    T21 -->|pattern| T42
+    T21 -->|components| T43
+    T31 -->|template| T32
+    T31 -->|template| T42
+    T31 -->|template| T43
+    T32 -->|examples| T33
+    T32 -->|candidate cases| T42
+    T42 -->|shortlist| T43
+    T42 -.->|test scenarios| TB
+    T21 -.->|open points| X1
+    T22 -.->|gaps| X1
+```
+
+Dashed: X.1 starts as soon as three members join; the AI testbed runs outside the Task Force.
+
+| From | To | Hands over | Members in both tasks |
+|---|---|---|---|
+| 1.1 Trust mechanism mapping | 1.4 Governance note | Gap list | Achim, Akira |
+| 1.1 Trust mechanism mapping | 2.1 Reference pattern | Gap list | Harris |
+| 1.1 Trust mechanism mapping | 2.2 MCP and A2A gap analysis | Findings on identity and delegation | Haluk |
+| 2.2 MCP and A2A gap analysis | 2.1 Reference pattern | Gap list | Crispin, Muhammad |
+| 2.1 Reference pattern | 1.4 Governance note | Reference pattern | **None yet** |
+| 2.1 Reference pattern | 4.2 AI testbed scenarios | Reference pattern | **None yet** |
+| 2.1 Reference pattern | 4.3 AI testbed demo plan | Components | Crispin, Muhammad |
+| 3.1 Shared template | 3.2 First 10 use cases | Template | Akira, Sohvi |
+| 3.1 Shared template | 4.2 AI testbed scenarios | Template | Akira, Sohvi |
+| 3.1 Shared template | 4.3 AI testbed demo plan | Template | Akira, Crispin, Muhammad |
+| 3.2 First 10 use cases | 3.3 One-page value case | Examples | Achim, Felix |
+| 3.2 First 10 use cases | 4.2 AI testbed scenarios | Candidate cases | Akira, Sohvi |
+| 4.2 AI testbed scenarios | 4.3 AI testbed demo plan | Shortlist | Akira, Yasser |
+
+How we handle them:
+
+- Members who are in both tasks carry results across. Where no member is shared, the two coordinators agree who keeps the link.
+- To flag a dependency, comment on the other task's working document. For comment access, contact Anil.
+- Tasks 1.1 and 3.1 each feed three other tasks, so their early drafts matter most.
+
 ## How we work
 
 - A task starts as soon as three members join; one of them coordinates.
